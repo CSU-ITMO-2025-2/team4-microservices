@@ -1,0 +1,10 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+sqlalchemy==2.0.36
+psycopg[async]==3.2.3
+greenlet==3.1.1
+aiosqlite==0.20.0
+alembic==1.13.3
+aiokafka==0.10.0
+pydantic-settings==2.6.1
+pytest==8.3.3
